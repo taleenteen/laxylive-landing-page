@@ -1,0 +1,7 @@
+services:
+  frontend:
+    build: .
+    container_name: lazylive-frontend
+    ports:
+      - "3000:80" # Map host port 3000 to container port 80
+    restart: always
