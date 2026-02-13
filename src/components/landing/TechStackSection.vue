@@ -20,7 +20,7 @@ const techLogos = [
 
 <template>
   <!-- pb ใหญ่เพื่อให้ CtaSection overlap เข้ามาข้างล่างได้ -->
-  <section class="pt-16 pb-48 lg:pb-40 bg-gray-50 overflow-hidden">
+  <section class="pt-10 pb-24 lg:pt-16 lg:pb-40 bg-gray-50 overflow-hidden">
     <div class="container mx-auto px-4">
       
       <div class="flex flex-col lg:flex-row items-center">

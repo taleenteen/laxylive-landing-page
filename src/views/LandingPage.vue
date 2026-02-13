@@ -18,7 +18,7 @@ import Footer from '@/components/landing/Footer.vue';
       <ServiceSection />
       <UseCasesSection />
       <TechStackSection />
-      <CtaSection />
+      <!-- <CtaSection /> -->
     </main>
     <Footer />
   </div>

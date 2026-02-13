@@ -19,7 +19,7 @@ const footerLinks = ['Privacy Policy', 'Terms of Use', 'Legal', 'Site Map'];
 </script>
 
 <template>
-  <footer class="bg-white pt-16 pb-6">
+  <footer class="bg-white pt-16 pb-6 border-t border-gray-200 rounded-2xl">
     <div class="container-fluid p-0">
 
       <!-- Main footer content -->
@@ -34,7 +34,7 @@ const footerLinks = ['Privacy Policy', 'Terms of Use', 'Legal', 'Site Map'];
           <p class="text-gray-500 text-sm max-w-xs">
             Professional Streaming Platform & System Solution
           </p>
-          <div class="flex gap-3 pt-2 justify-center md:justify-start">
+          <!-- <div class="flex gap-3 pt-2 justify-center md:justify-start">
             <a
               v-for="(social, idx) in socialLinks"
               :key="idx"
@@ -43,7 +43,7 @@ const footerLinks = ['Privacy Policy', 'Terms of Use', 'Legal', 'Site Map'];
             >
               <Icon :icon="social.icon" class="text-lg" />
             </a>
-          </div>
+          </div> -->
         </div>
 
         <!-- Mobile Divider -->
@@ -70,7 +70,7 @@ const footerLinks = ['Privacy Policy', 'Terms of Use', 'Legal', 'Site Map'];
         <p class="text-xs text-gray-400">
           © 2026 laxylive Platform. All rights reserved.
         </p>
-        <div class="flex gap-6">
+        <!-- <div class="flex gap-6">
           <a
             v-for="link in footerLinks"
             :key="link"
@@ -79,7 +79,7 @@ const footerLinks = ['Privacy Policy', 'Terms of Use', 'Legal', 'Site Map'];
           >
             {{ link }}
           </a>
-        </div>
+        </div> -->
       </div>
     </div>
   </footer>
